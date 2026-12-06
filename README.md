@@ -1,5 +1,7 @@
 # 1oopsBoons for NEXFOOT
 
+**1oopsBoons 作者：K1**
+
 1oopsBoons 是 CarLoop 的社群控制器固件。NEXFOOT 的四顆旋鈕各有一個 A–D 槽位，短按 FN 在鼓、Bass、Chord、Lead 四組之間切換。搭配 RESONA BOX 時，NEXFOOT 負責演奏和選音，RESONA BOX 負責發聲、錄音、循環播放和軌道編輯。
 
 [下載 1oopsBoons 1.0.15](https://github.com/k2-k3n/1oopsboons/releases/latest)
